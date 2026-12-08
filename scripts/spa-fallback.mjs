@@ -10,7 +10,9 @@ if (ids.length !== 13) throw new Error(`expected 13 regions, found ${ids.length}
 for (const id of ids) {
   const dir = path.join('dist', 'region', id);
   fs.mkdirSync(dir, { recursive: true });
-  fs.writeFileSync(path.join(dir, 'index.html'), shell);
+  // per-route canonical and og:url so each region page points at its own address
+  const page = shell.replace(/(rel="canonical" href="|property="og:url" content=")([^"]+)"/g, (_, attr, url) => `${attr}${url}region/${id}/"`);
+  fs.writeFileSync(path.join(dir, 'index.html'), page);
 }
 fs.writeFileSync('dist/404.html', shell);
 fs.writeFileSync('dist/.nojekyll', '');
