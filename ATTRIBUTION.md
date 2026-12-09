@@ -18,3 +18,7 @@
 ## Fonts and libraries
 - IBM Plex Sans Arabic (SIL Open Font License 1.1) via @fontsource.
 - React, Three.js, React Three Fiber, Drei, Framer Motion, Tailwind CSS (MIT).
+
+## 3D models
+
+All 13 heritage dioramas and 13 dish models are original procedural 3D geometry generated in the browser with Three.js (terrain height fields, instanced architecture and vegetation, lathe-turned vessels, displaced food surfaces, instanced rice grains). No third-party 3D assets, scans or paid image-to-3D services were used. The supplied photographs served only as visual references, and are shown as a fallback on devices without WebGL. The models are artistic simplifications, not survey-accurate reconstructions. Al-Masjid al-Haram and Al-Masjid an-Nabawi are shown respectfully, with no markers or interactive elements on them.

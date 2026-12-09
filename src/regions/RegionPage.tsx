@@ -2,11 +2,15 @@ import { lazy, Suspense } from 'react';
 import { motion } from 'framer-motion';
 import { regions, foodSrc, landscapeSrc, type Region } from '../data/regions';
 import { navigate } from '../router';
-import HeritageEnvironment from '../components/HeritageEnvironment';
+import RegionEnvironment from '../three/RegionEnvironment';
 import FoodPresentation from '../components/FoodPresentation';
 import Quiz from '../components/Quiz';
+import { dishLoaders } from '../food';
+import { hasWebGL } from '../scenes/mapGeometry';
 
 const ModelViewer = lazy(() => import('../components/ModelViewer'));
+const FoodViewer = lazy(() => import('../food/FoodViewer'));
+const webgl = hasWebGL();
 const logo = `${import.meta.env.BASE_URL}assets/brand/logo.webp`;
 const arabicNum = (n: number) => n.toLocaleString('ar-SA').padStart(2, '٠');
 
@@ -30,7 +34,7 @@ export default function RegionPage({ region }: { region: Region }) {
 
       {/* 1–2. Region name and immersive heritage environment */}
       <section className="relative h-svh min-h-[560px] w-full overflow-hidden" aria-labelledby="region-title">
-        <HeritageEnvironment region={region} />
+        <RegionEnvironment region={region} />
 
         <header className="absolute inset-x-0 top-0 z-20 flex items-center justify-between p-4 sm:p-6">
           <button onClick={() => navigate('/')} className="focus-ring flex items-center gap-2 rounded-full bg-ivory/85 py-1.5 pr-1.5 pl-4 text-sm font-medium text-brown shadow-sm backdrop-blur hover:bg-ivory">
@@ -90,6 +94,10 @@ export default function RegionPage({ region }: { region: Region }) {
               <Suspense fallback={<img src={foodSrc(region.id)} alt={region.dish.name} className="rounded-[2rem]" />}>
                 <ModelViewer url={region.dish.model} label={region.dish.name} />
                 <p className="mt-3 text-center text-xs text-brown/55">نموذج ثلاثي الأبعاد حقيقي — اسحب للتدوير واستخدم العجلة أو إصبعين للتكبير</p>
+              </Suspense>
+            ) : dishLoaders[region.id] && webgl ? (
+              <Suspense fallback={<div className="grid aspect-square place-items-center rounded-[2rem] bg-sand text-sm text-brown/60">جارٍ تحميل النموذج…</div>}>
+                <FoodViewer region={region} />
               </Suspense>
             ) : (
               <FoodPresentation region={region} />
