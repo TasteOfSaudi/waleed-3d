@@ -9,7 +9,7 @@
 - اختبار قصير لكل منطقة.
 - يُعرض المسجد الحرام والمسجد النبوي باحترام ودون أي علامات تفاعلية عليهما.
 
-الموقع: https://waleed-tasteofsaudi.github.io/
+الموقع: https://tasteofsaudi.github.io/waleed-3d/
 
 ## مشروع مستقل
 
@@ -17,10 +17,10 @@
 
 | | النسخة الأصلية | النسخة ثلاثية الأبعاد (هذا المستودع) |
 |---|---|---|
-| الموقع | https://tasteofsaudi.github.io/ | https://waleed-tasteofsaudi.github.io/ |
-| المستودع | `TasteOfSaudi/tasteofsaudi.github.io` | `waleed-tasteofsaudi/waleed-tasteofsaudi.github.io` |
+| الموقع | https://tasteofsaudi.github.io/ | https://tasteofsaudi.github.io/waleed-3d/ |
+| المستودع | `TasteOfSaudi/tasteofsaudi.github.io` | `TasteOfSaudi/waleed-3d` |
 
-لكل مشروع مستودعه ونشره الخاص؛ التحديثات هنا لا تؤثر في النسخة الأصلية.
+المشروعان في منظمة TasteOfSaudi، ولكل منهما مستودعه ونشره الخاص؛ التحديثات هنا لا تؤثر في النسخة الأصلية.
 
 ## التطوير
 

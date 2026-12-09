@@ -2,9 +2,9 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-// 3D edition: organisation GitHub Pages site (waleed-tasteofsaudi.github.io) is served from the domain root.
+// 3D edition: GitHub Pages project site TasteOfSaudi/waleed-3d, served at https://tasteofsaudi.github.io/waleed-3d/
 export default defineConfig({
-  base: '/',
+  base: '/waleed-3d/',
   plugins: [react(), tailwindcss()],
   build: {
     chunkSizeWarningLimit: 1600,
