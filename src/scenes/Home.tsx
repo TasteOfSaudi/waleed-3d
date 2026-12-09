@@ -53,7 +53,7 @@ export default function Home() {
           <img src={logo} alt="شعار مذاق المملكة" className="h-12 w-12 rounded-full object-cover shadow-sm ring-1 ring-gold/40 sm:h-14 sm:w-14" />
           <div className="leading-tight">
             <p className="text-lg font-bold text-green sm:text-xl">مذاق المملكة</p>
-            <p className="text-[11px] tracking-wider text-brown/60">TASTE OF SAUDI ARABIA</p>
+            <p className="text-[11px] tracking-wider text-brown/60">TASTE OF SAUDI ARABIA 3D</p>
           </div>
         </div>
         <button onClick={() => setCredits(true)} className="focus-ring pointer-events-auto rounded-full border border-gold/50 bg-ivory/80 px-4 py-1.5 text-xs text-brown/80 backdrop-blur hover:bg-sand">

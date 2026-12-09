@@ -15,7 +15,7 @@ export default function App() {
   const isHome = path === '/' || path === '/index.html';
 
   useEffect(() => {
-    document.title = region ? `${region.name} — مذاق المملكة` : 'مذاق المملكة | Taste of Saudi Arabia';
+    document.title = region ? `${region.name} — مذاق المملكة ثلاثي الأبعاد` : 'مذاق المملكة — التجربة ثلاثية الأبعاد | Taste of Saudi Arabia 3D';
   }, [region]);
 
   const key = isHome ? 'home' : region ? region.id : 'nf';

@@ -2,7 +2,7 @@ import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
 import tailwindcss from '@tailwindcss/vite';
 
-// Organisation GitHub Pages site (waleed-tasteofsaudi.github.io) is served from the domain root.
+// 3D edition: organisation GitHub Pages site (waleed-tasteofsaudi.github.io) is served from the domain root.
 export default defineConfig({
   base: '/',
   plugins: [react(), tailwindcss()],
